@@ -49,6 +49,22 @@ a {
     font-size: 1rem;
 }
 
+.sectionTitles::before {
+    transition: .5s;
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    background-color: #BB3D33;
+    height: 3px;
+    box-sizing: border-box;
+    width: 75%;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 @media (min-width: 768px) {
     h1 {
         font-size: 3rem;

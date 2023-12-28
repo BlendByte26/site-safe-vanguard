@@ -5,7 +5,12 @@ export default {
         "./src/**/*.{js,ts,jsx,tsx}",
     ],
     theme: {
-        extend: {},
+        extend: {
+            colors: {
+                costumRed: '#BB3D33',
+            },
+        },
     },
+
     plugins: [],
 }
