@@ -2,32 +2,27 @@ import { HiOutlineChevronRight } from "react-icons/hi";
 import heroHome from '../assets/bg-home.jpg'
 import { NavBar } from '../components/navBar';
 import { Footer } from '../components/footer';
-import { contentPT } from "../data/content-PT";
+import './homeStyle.css'
+import useLanguage from "../hook/useLanguage";
 
 export function Home() {
 
-  const sectionStyles = {
-    section: "w-full h-auto px-[5%] py-6 flex odd:flex-row-reverse  items-center justify-between",
-    textDiv: "flex flex-col gap-5 items-start max-w-[50%]",
-    img: "max-w-[45%]",
-    btn: "mt-auto text-base text-costumRed font-bold mb-[20px] flex gap-2 items-center",
-    text: "flex gap-2 items-center text-base"
-  }
+  const { language, isPT } = useLanguage();
 
-  const gridItems = contentPT.map((data, index) => (
-    <section className={sectionStyles.section} key={index} id={data.id}>
-      <div className={sectionStyles.textDiv} id="about">
-        <h1 className='sectionTitles relative'>{data.title}</h1>
+  const gridItems = language.map((data, index) => (
+    <section className="homeSection" key={index} id={data.id}>
+      <div id="about">
+        <h1>{data.title}</h1>
         {data.texts.map((text, index) => (
           <>
-            {text.link ? <a href={text.link} key={index} className={`${text.strong ? "font-bold" : null} ${sectionStyles.text}`}>{text.icon}{text.text}</a> :
-              <p key={index} className={`${text.strong ? "font-bold" : null} ${sectionStyles.text}`}>{text.icon}{text.text}</p>}
+            {text.link ? <a href={text.link} key={index} className={`${text.strong ? "font-bold" : null}`}>{text.icon}{text.text}</a> :
+              <p key={index} className={`${text.strong ? "font-bold" : null}`}>{text.icon}{text.text}</p>}
           </>
         ))}
 
-        {data.btn.link ? <a className={sectionStyles.btn} href={data.btn.link}>{data.btn.text} <HiOutlineChevronRight /></a> : null}
+        {data.btn.link ? <a href={data.btn.link}>{data.btn.text} <HiOutlineChevronRight /></a> : null}
       </div>
-      <img className={sectionStyles.img} src={data.img} alt="" />
+      <img src={data.img} alt="" />
     </section>
   ));
 
@@ -36,8 +31,8 @@ export function Home() {
       <NavBar />
       <section className='w-full h-[100vh] relative overflow-hidden'>
         <section className='text-white absolute z-20 top-1/2 transform -translate-y-1/2 w-full px-[5%] '>
-          <h1>Safe Vanguard</h1>
-          <h2>A sua segurança, a nossa prioridade</h2>
+          <h1 className="md:text-[70px] font-bold">Safe Vanguard</h1>
+          <h2 className="md:text-[50px] font-light">{isPT ? "A sua segurança, a nossa prioridade" : "Your security, our priority"}</h2>
         </section>
         <svg className='h-[80%] w-auto absolute right-0 translate-x-[35%] z-10 top-1/2 transform -translate-y-1/2' width="127" height="144" viewBox="0 0 127 144" fill="none" xmlns="http://www.w3.org/2000/svg ">
           <path d="M63.3704 0.191467C84.2847 12.4875 105.199 24.7836 126.113 37.0825V110.299C106.112 121.468 86.1143 132.64 66.1134 143.808V43.1009C73.0189 49.3465 79.9244 55.5892 86.827 61.8348V113.341C88.3134 112.511 89.7998 111.68 91.2891 110.85C91.2891 95.8565 91.2891 80.863 91.2891 65.8694C95.7744 69.9244 100.26 73.9823 104.745 78.0373V103.337C106.214 102.516 107.683 101.694 109.155 100.876V46.9462C93.8954 37.9739 78.6329 29.0017 63.3733 20.0294V0.191467H63.3704Z" fill="#963435" />

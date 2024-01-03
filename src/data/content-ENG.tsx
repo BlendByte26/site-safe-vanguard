@@ -8,28 +8,28 @@ import contactsImg from '../assets/home/contacts.jpg'
 
 import { Section } from "./content-PT";
 
-export const contentPT: Section[] = [
+export const contentENG: Section[] = [
     {
         id: "about",
-        title: "Sobre",
+        title: "About",
         texts: [
             {
-                text: "A segurança tem de ser encarada de um ponto de vista holístico: o perímetro que existia nas arquiteturas tradicionais desvaneceu-se. O seu novo paradigma obriga a que o enfoque se centre nos utilizadores e nos dados.",
+                text: "Security must be approached from a holistic point of view: the perimeter that existed in traditional architectures has faded. The new paradigm requires a focus on users and data. ",
                 strong: false,
                 icon: false
             },
             {
-                text: "Fruto de uma nova realidade que nos invadiu, a mobilidade é hoje um fator indissociável dos hábitos banais de utilização das TIs e dos seus dispositivos, cuja segurança continua a ser ainda um desafio e tem forçosamente de ser endereçado com a devida propriedade.",
+                text: "As a result of a new reality that has invaded us, mobility today is an inseparable factor of the mundane habits of IT use and its devices, whose security remains a challenge and must necessarily be addressed with due propriety. ",
                 strong: false,
                 icon: false
             },
             {
-                text: "A abrangência das redes a uma nova multitude de dispositivos não tradicionais, IoT, apresenta um novo paradigma, que requer uma abordagem com uma maior flexibilidade e versatilidade do que é realizado para as redes tradicionais.",
+                text: "The expansion of networks to a new multitude of non-traditional devices, IoT, presents a new paradigm, requiring an approach with greater flexibility and versatility than what is done for traditional networks. ",
                 strong: false,
                 icon: false
             },
             {
-                text: "Contamos com uma equipa altamente qualificada, capaz de avaliar o estado de maturidade da sua empresa e de aconselhar um plano de transformação adaptado às suas necessidades, que podem ir desde a otimização das infraestruturas atuais à adição de componentes cirúrgicos que contribuam para a sua resiliência e segurança.",
+                text: "We have a highly qualified team, capable of assessing the maturity state of your company and advising a transformation plan adapted to your needs, which can range from optimizing current infrastructures to adding surgical components that contribute to its resilience and security.",
                 strong: false,
                 icon: false
             },
@@ -42,40 +42,40 @@ export const contentPT: Section[] = [
     },
     {
         id: "services",
-        title: "Oferta de Serviços",
+        title: "Service Offerings ",
         texts: [
             {
                 strong: false,
                 icon: false,
-                text: "Todas as soluções são desenhadas de modo a maximizar os seus benefícios tirando partido de tecnologias avançadas, em parceria com os principais fabricantes a nível mundial."
+                text: "All solutions are designed to maximize their benefits by leveraging advanced technologies, in partnership with leading manufacturers worldwide."
             },
             {
-                text: "Serviços de Consultoria para Cibersegurança",
+                text: "Cybersecurity Consulting Services ",
                 strong: true,
                 icon: false
             },
             {
                 strong: false,
                 icon: false,
-                text: "Serviços focados na importância da segurança das pessoas e dados no acesso e disponibilização de serviços de TI."
+                text: "Services focused on the importance of security for people and data in the access and provision of IT services. "
             },
             {
                 strong: true,
                 icon: false,
-                text: "Visibilidade do Estado da Segurança das Organizações",
+                text: "Visibility of the Security State of Organizations ",
             },
             {
                 strong: false,
                 icon: false,
-                text: "Assessments e auditorias com vista à análise do estado de segurança e exposição das organizações, em termos de vulnerabilidades internas e externas, redundância e resiliência, com o objectivo de preparação para cenários diversos, como contigências ou continuidade de negócio.",
+                text: "Assessments and audits aimed at analyzing the security state and exposure of organizations, in terms of internal and external vulnerabilities, redundancy, and resilience, with the goal of preparation for various scenarios, such as contingencies or business continuity. ",
             },
             {
-                text: "Desenho, Implementação e Suporte de Soluções de Cibersegurança",
+                text: "Design, Implementation, and Support of Cybersecurity Solutions ",
                 strong: true,
                 icon: false,
             },
             {
-                text: "Desenho, implementação e suporte de Soluções “secured by design” à medida do cliente, adequadas a cada caso. ",
+                text: "Design, implementation, and support of “secured by design” solutions tailored to the client, suitable for each case. ",
                 strong: false,
                 icon: false,
             },
@@ -85,42 +85,42 @@ export const contentPT: Section[] = [
                 icon: false,
             },
             {
-                text: "Acções de formação e sensibilização para utilizadores finais, assentes na temática e riscos inerentes às tecnologias de informação.",
+                text: "Training and awareness actions for end-users, based on the themes and risks inherent in information technologies.",
                 strong: false,
                 icon: false,
             },
         ], btn: {
             link: "/#contacts",
-            text: "Contact-te nos!"
+            text: "Contact us!"
         },
         img: servicosImg,
     },
     {
         id: "networking",
-        title: "Oferta Networking",
+        title: "Networking Offer",
         texts: [
             {
-                text: "Serviços de Consultoria para Networking",
+                text: "Networking Consulting Services ",
                 strong: true
             },
             {
-                text: "Serviços de Consultoria para Networking",
+                text: "Services focused on aspects of LAN, WAN, and Wi-Fi networks. ",
                 strong: false
             },
             {
-                text: "Visibilidade do Estado das Redes das Organizações",
+                text: "Visibility of the State of Organizations' Networks",
                 strong: true
             },
             {
-                text: "Assessments e auditorias com vista à análise do estado de segurança e exposição das organizações, no que diz respeito às suas redes LAN, WAN e Wi-Fi, em termos de redundância e resiliência, com o objectivo de preparação para cenários diversos, como contigências ou continuidade de negócio.",
+                text: "Assessments and audits aimed at analyzing the security state and exposure of organizations regarding their LAN, WAN, and Wi-Fi networks, in terms of redundancy and resilience, with the goal of preparation for various scenarios, such as contingencies or business continuity. ",
                 strong: false
             },
             {
-                text: "Desenho, Implementação e Suporte de Redes LAN, WAN e Wi-Fi",
+                text: "Design, Implementation, and Support of LAN, WAN, and Wi-Fi Networks ",
                 strong: true
             },
             {
-                text: "Desenho, implementação e suporte de Soluções de redes LAN, WAN e Wi-Fi, incluindo a realização de “site surveys”. ",
+                text: "Design, implementation, and support of LAN, WAN, and Wi-Fi network solutions, including conducting “site surveys”.",
                 strong: false
             },
         ],
@@ -132,7 +132,7 @@ export const contentPT: Section[] = [
     },
     {
         id: "contacts",
-        title: "Contactos",
+        title: "Contacts",
         texts: [
             {
                 text: "info@safevanguard.com",

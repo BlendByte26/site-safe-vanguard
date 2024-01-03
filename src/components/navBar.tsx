@@ -1,16 +1,32 @@
+import { BiMenu } from "react-icons/bi";
 import logoHor from '../assets/logo-hor.png'
-
+import './navBarStyle.css'
+import { useState } from "react";
+import useLanguage from "../hook/useLanguage";
 export function NavBar() {
+
+  const pageWidth = window.innerWidth;
+  const [active, setActive] = useState<boolean>();
+
+  const { changeLanguage, language} = useLanguage();
   return (
-      <nav className='w-full h-14 grid grid-cols-3 px-6 z-50 items-center justify-center fixed shadow-lg top-0 left-0 text-back bg-white'>
-        <img src={logoHor} alt="logo" className='max-h-[60%] aspect-auto' />
-        <div className='w-auto h-auto flex items-center justify-center gap-10'>
-          <a className='text-lg font-semibold' href="/#about">Sobre</a>
-          <a className='text-lg font-semibold' href="/#services">Serviços</a>
-          <a className='text-lg font-semibold' href="/#networking">Networking</a>
-          <a className='text-lg font-semibold' href="/#contacts">Contactos</a>
-        </div>
-      </nav>
+    <nav className={`navBar ${active ? "active" : null}`}>
+      <div className='images'>
+        <a className='logo' href="/"><img src={logoHor} alt="logo" /></a>
+        {pageWidth <= 1200 ? <BiMenu className="menu" onClick={() => setActive(!active)} /> : null}
+      </div>
+      <div className='links'>
+        {language.map((data, index) => (
+          <a className='text-lg font-medium' key={index} onClick={() => setActive(false)} href={`/#${data.id}`}>{data.title}</a>
+        ))}
+      </div>
+      <div className="language">
+        <label className="toggle">
+          <input type="checkbox" id="toggleSwitch" onClick={() => {changeLanguage()}}/>
+            <span className="slider round"></span>
+        </label>
+      </div>
+    </nav>
   );
 }
 
