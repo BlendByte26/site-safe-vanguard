@@ -109,7 +109,7 @@ export const contentPT: Section[] = [
             },
         ], btn: {
             link: "/#contacts",
-            text: "Contact-te nos!"
+            text: "Contacte-nos!"
         },
         img: servicosImg,
     },
