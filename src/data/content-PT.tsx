@@ -56,7 +56,7 @@ export const contentPT: Section[] = [
             link: "",
             text: "Texto"
         },
-        img: aboutImg,
+        img: networkingImg,
     },
     {
         id: "services",
@@ -108,8 +108,8 @@ export const contentPT: Section[] = [
                 icon: false,
             },
         ], btn: {
-            link: "/#contacts",
-            text: "Contacte-nos!"
+            link: "",
+            text: ""
         },
         img: servicosImg,
     },
@@ -146,7 +146,7 @@ export const contentPT: Section[] = [
             link: "",
             text: ""
         },
-        img: networkingImg,
+        img: contactsImg,
     },
     {
         id: "contacts",
@@ -170,6 +170,6 @@ export const contentPT: Section[] = [
             link: "",
             text: ""
         },
-        img: contactsImg,
+        img: aboutImg,
     }
 ]
