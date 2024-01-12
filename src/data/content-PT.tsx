@@ -103,7 +103,7 @@ export const contentPT: Section[] = [
                 icon: false,
             },
             {
-                text: "Acções de formação e sensibilização para utilizadores finais, assentes na temática e riscos inerentes às tecnologias de informação.",
+                text: "Ações de formação e sensibilização para utilizadores finais, assentes na temática e riscos inerentes às tecnologias de informação.",
                 strong: false,
                 icon: false,
             },
@@ -130,7 +130,7 @@ export const contentPT: Section[] = [
                 strong: true
             },
             {
-                text: "Assessments e auditorias com vista à análise do estado de segurança e exposição das organizações, no que diz respeito às suas redes LAN, WAN e Wi-Fi, em termos de redundância e resiliência, com o objectivo de preparação para cenários diversos, como contigências ou continuidade de negócio.",
+                text: "Assessments e auditorias com vista à análise do estado de segurança e exposição das organizações, no que diz respeito às suas redes LAN, WAN e Wi-Fi, em termos de redundância e resiliência, com o objetivo de preparação para cenários diversos, como contingências ou continuidade de negócio.",
                 strong: false
             },
             {
