@@ -38,7 +38,7 @@ export const contentENG: Section[] = [
             link: "",
             text: "Texto"
         },
-        img: aboutImg,
+        img: networkingImg,
     },
     {
         id: "services",
@@ -128,7 +128,7 @@ export const contentENG: Section[] = [
             link: "",
             text: ""
         },
-        img: networkingImg,
+        img: contactsImg,
     },
     {
         id: "contacts",
@@ -152,6 +152,6 @@ export const contentENG: Section[] = [
             link: "",
             text: ""
         },
-        img: contactsImg,
+        img: aboutImg,
     }
 ]
