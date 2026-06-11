@@ -1,71 +1,53 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-body {
-    margin: 0;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0D0D0D;
+  }
+
+  body {
+    @apply font-sans antialiased;
+    background-color: #0D0D0D;
+    color: #FFFFFF;
     overflow-x: hidden;
-    scroll-behavior: smooth;
-    font-family: 'Poppins', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+    color: #FFFFFF;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
 }
 
-h1 {
-    font-size: 2.5rem;
-}
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
 
-h2 {
-    font-size: 2rem;
-}
+  .bg-grid-dark {
+    background-image: linear-gradient(
+        rgba(255, 255, 255, 0.015) 1px,
+        transparent 1px
+      ),
+      linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.015) 1px,
+        transparent 1px
+      );
+    background-size: 64px 64px;
+  }
 
-h3 {
-    font-size: 1.75rem;
-}
+  .red-bar-left {
+    border-left: 2px solid #C8102E;
+  }
 
-h4 {
-    font-size: 1.5rem;
-}
-
-h5 {
-    font-size: 1.25rem;
-}
-
-h6 {
-    font-size: 1rem;
-}
-
-button,
-input[type="button"],
-input[type="reset"],
-input[type="submit"] {
-    font-size: 1rem;
-}
-
-a {
-    font-size: 1rem;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-@media screen and (max-width: 1200px) {
-    h1 {
-        font-size: 3rem;
-    }
-    h2 {
-        font-size: 2.25rem;
-    }
-    h3 {
-        font-size: 1.75rem;
-    }
-    button,
-    input[type="button"],
-    input[type="reset"],
-    input[type="submit"] {
-        font-size: 1.25rem;
-    }
-    a {
-        font-size: 1.25rem;
-    }
+  .red-top-border {
+    border-top: 2px solid #C8102E;
+  }
 }

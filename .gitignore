@@ -10,6 +10,11 @@
 
 # production
 /build
+/dist
+
+# env
+.env
+.env.local
 /*.rar
 # misc
 .DS_Store
